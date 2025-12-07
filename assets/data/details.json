@@ -1,0 +1,63 @@
+{
+  "recipe": {
+    "id": 501,
+    "title": "Spicy chicken burger with French fries",
+    "image": "https://images.pexels.com/photos/1633578/pexels-photo-1633578.jpeg",
+    "rating": 4.6,
+    "reviews": "13k Reviews",
+    "cook_time": "20 min",
+    "is_bookmarked": false
+  },
+  "chef": {
+    "name": "Laura Wilson",
+    "profile_image": "https://randomuser.me/api/portraits/women/65.jpg",
+    "location": "Lagos, Nigeria",
+    "is_following": false
+  },
+  "tabs": [
+    { "name": "Ingredient", "active": true },
+    { "name": "Procedure", "active": false }
+  ],
+  "serving": {
+    "serves": "1 serve",
+    "total_items": 10
+  },
+  "ingredients": [
+    {
+      "id": 1,
+      "name": "Tomatos",
+      "quantity": "500g",
+      "icon": "https://cdn-icons-png.flaticon.com/512/2909/2909808.png"
+    },
+    {
+      "id": 2,
+      "name": "Cabbage",
+      "quantity": "300g",
+      "icon": "https://cdn-icons-png.flaticon.com/512/765/765560.png"
+    },
+    {
+      "id": 3,
+      "name": "Taco",
+      "quantity": "300g",
+      "icon": "https://cdn-icons-png.flaticon.com/512/3075/3075977.png"
+    },
+    {
+      "id": 4,
+      "name": "Slice Bread",
+      "quantity": "300g",
+      "icon": "https://cdn-icons-png.flaticon.com/512/1046/1046873.png"
+    },
+    {
+      "id": 5,
+      "name": "Chicken Breast",
+      "quantity": "400g",
+      "icon": "https://cdn-icons-png.flaticon.com/512/1999/1999075.png"
+    },
+    {
+      "id": 6,
+      "name": "Cheddar Cheese",
+      "quantity": "100g",
+      "icon": "https://cdn-icons-png.flaticon.com/512/590/590836.png"
+    }
+  ]
+}
